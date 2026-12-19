@@ -1,0 +1,116 @@
+media:
+  input: images
+  output: /images
+content:
+- name: site
+  label: Business and packages
+  type: file
+  path: content.json
+  format: json
+  fields:
+  - name: name
+    label: Name
+    type: string
+    required: true
+  - name: tagline
+    label: Tagline
+    type: string
+    required: true
+  - name: location
+    label: Location
+    type: string
+    required: true
+  - name: title
+    label: Title
+    type: string
+    required: true
+  - name: accent
+    label: Accent
+    type: string
+    required: true
+  - name: intro
+    label: Intro
+    type: text
+    required: true
+  - name: photo
+    label: Photo
+    type: string
+    description: Enter default or a public image URL.
+    required: true
+  - name: phone
+    label: Phone
+    type: string
+    required: true
+  - name: email
+    label: Email
+    type: string
+    required: true
+  - name: hours
+    label: Hours
+    type: string
+    required: true
+  - name: area
+    label: Area
+    type: string
+    required: true
+  - name: demo
+    label: Demo mode
+    type: boolean
+    required: false
+    description: Keep on for sample requests. Turn off after replacing the phone and
+      email.
+  - name: sizes
+    label: Sizes
+    type: object
+    required: true
+    list: true
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: extra
+      label: Extra
+      type: number
+      required: true
+  - name: packages
+    label: Packages
+    type: object
+    required: true
+    list: true
+    fields:
+    - name: name
+      label: Name
+      type: string
+      required: true
+    - name: price
+      label: Price
+      type: number
+      required: true
+    - name: duration
+      label: Duration
+      type: string
+      required: true
+    - name: items
+      label: Items
+      type: string
+      required: true
+      list: true
+    - name: featured
+      label: Featured
+      type: boolean
+      required: false
+  - name: faq
+    label: Faq
+    type: object
+    required: true
+    list: true
+    fields:
+    - name: question
+      label: Question
+      type: string
+      required: true
+    - name: answer
+      label: Answer
+      type: text
+      required: true
