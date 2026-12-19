@@ -1,0 +1,75 @@
+{
+  "name": "Tideline",
+  "tagline": "Auto Detailing",
+  "location": "New Haven, CT",
+  "title": "Showroom shine.",
+  "accent": "At your door.",
+  "intro": "Mobile detailing for cars, trucks and SUVs. We bring our own water, power and supplies to your driveway.",
+  "photo": "default",
+  "phone": "(203) 555-0148",
+  "email": "hello@tideline.example",
+  "hours": "Mon to Sat, 8 am to 6 pm",
+  "area": "New Haven, Hamden, East Haven, West Haven and North Haven",
+  "demo": true,
+  "sizes": [
+    {
+      "name": "Car",
+      "extra": 0
+    },
+    {
+      "name": "SUV",
+      "extra": 25
+    },
+    {
+      "name": "Truck",
+      "extra": 40
+    }
+  ],
+  "packages": [
+    {
+      "name": "Exterior Wash",
+      "price": 85,
+      "duration": "1 to 1.5 hours",
+      "items": [
+        "Foam soak and hand wash",
+        "Wheels and tires cleaned",
+        "Spray sealant and glass polish"
+      ]
+    },
+    {
+      "name": "Full Detail",
+      "price": 215,
+      "duration": "3 to 4 hours",
+      "featured": true,
+      "items": [
+        "Everything in Exterior Wash",
+        "Everything in Interior Reset",
+        "Paint decontamination and wax"
+      ]
+    },
+    {
+      "name": "Interior Reset",
+      "price": 145,
+      "duration": "2 to 3 hours",
+      "items": [
+        "Seats, mats and trunk vacuumed",
+        "Carpets and fabric spot cleaned",
+        "Dash, console and glass cleaned"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Where can you detail my car?",
+      "answer": "We need permission to work on a private, level driveway with space to open all four doors. We bring water and power."
+    },
+    {
+      "question": "What affects the final price?",
+      "answer": "Heavy pet hair, stains and excessive mud may take extra time. We confirm any additional cost with you before starting."
+    },
+    {
+      "question": "What happens if it rains?",
+      "answer": "We can work under suitable cover. Otherwise, we will arrange a new time at no extra charge."
+    }
+  ]
+}
