@@ -152,7 +152,7 @@ const el = (tag,text,cls='') => {
   n.className=cls;
   return n;
 };
-fetch('content.json').then(r=>r.json()).then(init).catch(e=>{
+fetch('content.json?site=2',{cache:'no-cache'}).then(r=>r.json()).then(init).catch(e=>{
   document.body.prepend(el('p','Could not load the site. Serve the dist folder over HTTP and check content.json.'));
   console.error(e);
 });
